@@ -21,8 +21,8 @@ HTML is not Markdown, but Markdown, IS HTML.
 
 ```mermaid
 graph TD;
-    A-->B;
+    A-->D;
     A-->C;
     B-->D;
-    C-->D;
+    C-->B;
 ```
