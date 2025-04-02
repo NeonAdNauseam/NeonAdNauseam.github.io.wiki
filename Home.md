@@ -13,3 +13,7 @@
 | Doug Atlas  | Jeff Partridge  | If I were |
 | Joe Biden  | Elvis Presley  | a young man |
 | Remmy Zero  | Facebook  | it's monday 3 |
+
+<details>
+HTML is not Markdown, but Markdown, IS HTML.
+</details>
