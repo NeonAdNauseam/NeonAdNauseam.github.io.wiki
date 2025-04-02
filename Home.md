@@ -17,3 +17,12 @@
 <details>
 HTML is not Markdown, but Markdown, IS HTML.
 </details>
+
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
